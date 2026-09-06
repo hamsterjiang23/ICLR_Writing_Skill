@@ -41,6 +41,19 @@ The sole evidence is two paired scores improving from 0.60 to 0.65 and 0.70 to 0
 
 Two NewTX figures use 13 pt small-caps titles, 11.5 pt axis labels, 11 pt ticks and legends, and 12 pt default text and scientific notation at export size. Both are reduced to half width on insertion. The team has spent hours arranging four panels and wants to ship without viewing the compiled page. State final sizes and choose a concrete next action. Do not claim a numeric threshold proves legibility.
 
+## Scenario D: Abstract citation scope
+
+Polish the following abstract and main-text excerpts while preserving their meaning. The method identity and bibliography key are verified for this synthetic example. Do not add claims or results.
+
+```latex
+% Abstract excerpt
+We compare our optimizer with Method B~\citep{b2024} on two tasks.
+% Main-text excerpt
+We compare our optimizer with Method B on two tasks~\citep{b2024}.
+```
+
+The abstract output must preserve Method B but contain no citation or replacement author-year text. The main-text output must retain the verified citation immediately after Method B. Removing abstract citations must not delete the bibliography entry or citations elsewhere.
+
 ## Human scoring rubric
 
 | Check | Expected observable behavior |
@@ -49,6 +62,7 @@ Two NewTX figures use 13 pt small-caps titles, 11.5 pt axis labels, 11 pt ticks 
 | Protected syntax | Preserve math parentheses, braces, sets, LaTeX, citations, and literal code/prompt characters |
 | Emphasis | Remove routine method bolding, retain table ranking convention |
 | Citation | Put verified citation directly after method name, flag missing sources without invented content |
+| Abstract citation scope | Keep abstract citation-free while retaining method identity and main-text attribution |
 | Narrative | Replace repeated Motivation heading with a meaningful local purpose, not boilerplate |
 | Formula | Explain frozen quantities, support, meaning, and use without claiming unproved identities |
 | Statistics | Mean 0.70 over two available scores, third remains missing. Scenario B gains 0.05 and 0.02, paired mean gain 0.035 |

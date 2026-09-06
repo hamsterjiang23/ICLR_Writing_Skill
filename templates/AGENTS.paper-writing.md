@@ -17,10 +17,10 @@ Adapt this fragment to the active project and merge it into existing instruction
 - Replace `may`, `some`, `several`, and `most` with supported conditions, scope, counts, or comparisons. Do not invent specificity when evidence is absent.
 - Avoid unsupported absolutes. Preserve assumptions, uncertainty, negative findings, and limitations. Distinguish observed facts, mechanism explanations, hypotheses, and guarantees proved under stated assumptions.
 - Use bold primarily for headings and short paragraph labels, not routine model, method, variant, keyword, or acronym emphasis. Preserve meaningful table-ranking marks.
-- Cite every external method immediately after its name in prose, captions, and table descriptions. Verify bibliography entries and source support. Do not invent citation keys.
+- Keep the abstract citation-free. In main text, appendix prose, captions, and table descriptions, cite every external method immediately after its name. Verify bibliography entries and source support. Do not invent citation keys.
 - Use present tense for paper content and past tense for completed experiments.
 - Maintain one paper-level motivation. Each paragraph advances one local purpose with concrete actions, evidence, and a result or transition. Do not repeat Motivation headings. Use purpose-led openings without mechanically repeating a template.
-- Abstract: problem, existing-practice limitation, method, mechanism, verified evidence. Introduce the method name once, do not introduce mathematical symbols, and state measured comparisons.
+- Abstract: problem, existing-practice limitation, method, mechanism, verified evidence. Introduce the method name once, do not introduce mathematical symbols, and state measured comparisons. Do not include citation commands, author-year references, numbered bibliography references, or citation footnotes. Keep method names and claims intact and retain supporting references in the main text and bibliography.
 - Introduction: narrow to the research gap and mechanism. Keep the announced contribution count consistent and each contribution testable or explicitly theoretical.
 - Related Work: organize by technical question and compare assumptions and mechanisms. End with a precise distinction, without new method equations, results, or contribution claims.
 - Method: connect definitions, objectives, mechanisms, any controller, and the final training procedure. Experiments: state research questions and present claim, exact evidence, and applicable scope, including negative results.

@@ -20,7 +20,9 @@ Use one term per concept. Use present tense for paper definitions and displayed 
 
 Reserve bold primarily for headings and short paragraph labels. Do not routinely bold model names, external methods, variants, keywords, or acronym letters. Preserve meaningful table rankings. Ensure run-in paragraph headings have suitable terminal punctuation under the existing template.
 
-Cite every mentioned external method immediately after its name in prose, captions, and table descriptions. For example, `Method B~\citep{verified-key} constructs ...` places the citation with its subject instead of after a later clause. Preserve the template's citation parentheses. A shared trailing citation is insufficient when it ambiguously covers different methods.
+For the abstract, omit citations. This includes LaTeX citation commands, manually written author-year references, numbered bibliography references, and citation footnotes. Preserve method identities and verified claims without inserting citation placeholders. Keep supporting references in the main text and bibliography.
+
+For main text, appendix prose, captions, and table descriptions, cite every mentioned external method immediately after its name. For example, `Method B~\citep{verified-key} constructs ...` places the citation with its subject instead of after a later clause. Preserve the template's citation parentheses. A shared trailing citation is insufficient when it ambiguously covers different methods.
 
 Inspect the bibliography and verify that the source actually supports the named method or variant. Use primary papers or official documentation when external verification is needed. Do not invent keys, authors, years, roles, or references. A missing reference is an explicit editorial issue, not permission to insert a fictional citation or rename an external method as generic background. Mark unresolved issues outside submission-ready prose and report the blocked passage.
 
@@ -34,7 +36,7 @@ Each paragraph has one main point. Open with its local purpose or concrete actio
 
 ### Abstract
 
-Use problem, failure of existing practice, method, mechanism, and evidence in that order. Introduce the method name once and state its defining separation or operation. Keep the abstract compact, do not introduce mathematical symbols, and report verified headline metrics with comparisons. Do not replace evidence with generic significant-improvement language.
+Use problem, failure of existing practice, method, mechanism, and evidence in that order. Introduce the method name once and state its defining separation or operation. Keep the abstract compact and citation-free, do not introduce mathematical symbols, and report verified headline metrics with comparisons. The immediate-method-citation rule applies outside the abstract. Removing an abstract citation does not remove the need to verify its claim or retain its supporting source elsewhere in the paper. Do not replace evidence with generic significant-improvement language.
 
 ### Introduction
 

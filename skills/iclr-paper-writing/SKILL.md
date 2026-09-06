@@ -24,7 +24,7 @@ Read the manuscript entry point, target section, adjacent sections, and included
 
 ## Working contract
 
-Separate editable prose from protected mathematical, citation, code, and verbatim-prompt syntax before applying style rules. In prose, remove semicolons, parenthetical asides, and em dashes. Replace vague qualifiers with supported scope, not stronger claims. Place verified citations immediately after external method names. Keep emphasis restrained.
+Separate editable prose from protected mathematical, citation, code, and verbatim-prompt syntax before applying style rules. In prose, remove semicolons, parenthetical asides, and em dashes. Replace vague qualifiers with supported scope, not stronger claims. Keep the abstract citation-free. In main text, appendix prose, captions, and table descriptions, place verified citations immediately after external method names. Keep emphasis restrained.
 
 Connect each paragraph's purpose to the paper's single motivation. Explain objects and assumptions before key equations, then interpret the result and its next use. Distinguish identities, approximations, and chosen surrogates. Preserve uncertainty and missing results. Verify means, differences, and inference boundaries against supplied evidence.
 
