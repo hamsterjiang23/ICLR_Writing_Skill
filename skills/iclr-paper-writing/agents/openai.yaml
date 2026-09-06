@@ -1,0 +1,4 @@
+interface:
+  display_name: "ICLR Paper Writing"
+  short_description: "Precise paper writing, figures, and LaTeX checks"
+  default_prompt: "Use $iclr-paper-writing to revise this paper section while preserving verified claims, mathematical syntax, and the project template."

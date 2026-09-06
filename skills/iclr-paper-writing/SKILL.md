@@ -1,0 +1,37 @@
+---
+name: iclr-paper-writing
+description: Use when drafting, revising, or auditing an English ICLR-style research paper, its mathematical or experimental appendix, publication figures, or LaTeX submission package.
+---
+
+# ICLR Paper Writing
+
+Make one research argument precise, traceable, and readable. Prose carries the explanation. Equations and experiments support it. These are this skill's editorial conventions, not official ICLR rules.
+
+## Scope and preparation
+
+Follow the user's requested scope and the project's instructions. Preserve the target template, review anonymity, author edits, experimental values, stable labels, and appendix ownership unless explicitly asked to change them. Auditing does not authorize editing. Editing does not authorize publishing or rerunning experiments.
+
+Read the manuscript entry point, target section, adjacent sections, and included files. Search existing symbols, labels, citations, and relevant results before changing them. For layout work, inspect the current compiled page.
+
+## Read the relevant references before editing
+
+| Task | Required reference |
+| --- | --- |
+| Any prose revision, abstract, introduction, related work | [Language and narrative](references/language-and-narrative.md) |
+| Method, equations, proofs, results, numerical claims, appendices | [Mathematics and experiments](references/mathematics-and-experiments.md), plus language for prose |
+| Figures, captions, tables, algorithms | [Figures and tables](references/figures-and-tables.md), plus language for prose and mathematics for claims |
+| LaTeX changes, numbering, layout, compilation, submission packaging | [LaTeX and submission](references/latex-and-submission.md) |
+
+## Working contract
+
+Separate editable prose from protected mathematical, citation, code, and verbatim-prompt syntax before applying style rules. In prose, remove semicolons, parenthetical asides, and em dashes. Replace vague qualifiers with supported scope, not stronger claims. Place verified citations immediately after external method names. Keep emphasis restrained.
+
+Connect each paragraph's purpose to the paper's single motivation. Explain objects and assumptions before key equations, then interpret the result and its next use. Distinguish identities, approximations, and chosen surrogates. Preserve uncertainty and missing results. Verify means, differences, and inference boundaries against supplied evidence.
+
+Deliver scientific figures as PDF at their final insertion size. Check labels, legends, annotations, and math in the compiled paper at 100% viewer zoom. A standalone export, a large source font, or a 200% preview does not establish readability.
+
+## Verification and handoff
+
+After substantive LaTeX edits, compile into a temporary directory and inspect affected pages. Check cross-references, bibliography, labels, numbering, overflow, and appendix navigation. For submission, compile an extracted dependency-only package and resolve same-basename TeX/PDF collisions without deleting required figures.
+
+Report files changed, claims or arithmetic checked, tests actually run, and unresolved facts or warnings. Do not label a paper or figure verified when compilation or final-page inspection was unavailable. Deadline pressure does not supply missing evidence. Do not upload private material or publish without explicit authorization.

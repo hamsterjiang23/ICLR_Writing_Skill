@@ -1,0 +1,55 @@
+# Paper Writing Rules
+
+Adapt this fragment to the active project and merge it into existing instructions. Do not replace project-specific rules, a target conference template, or the user's explicit choices with this fragment. These are editorial defaults, not official ICLR requirements.
+
+## Scope and evidence
+
+- Preserve the active version, English research-paper style, template, anonymity settings, author edits, experimental data, stable labels, and appendix ownership unless a task requests changes.
+- Audit requests authorize inspection and reporting, not manuscript edits. Editing does not authorize new experiments, uploads, or public pushes.
+- Read the manuscript entry point, target section, neighboring sections, and included files. Search symbols, labels, citations, and supporting results before editing. Inspect the current PDF for layout work.
+- Use reference papers for organization, not as evidence for the current method. Inspect layout source, do not copy sentences, and avoid dependencies on private reference directories.
+
+## Language and argument
+
+- Paper prose does not use semicolons, parenthetical asides, or em dashes. Write important explanations as complete sentences.
+- Identify protected regions before style edits. Preserve required mathematical parentheses, braces, sets, minus signs, LaTeX commands, citation formatting, code, JSON, URLs, original prompts, and generated examples. Never apply global punctuation deletion.
+- Eliminate repeated wording such as `is is`. Prefer concrete verbs and one term per concept. Remove filler and unsupported novelty or intuitive-language claims.
+- Replace `may`, `some`, `several`, and `most` with supported conditions, scope, counts, or comparisons. Do not invent specificity when evidence is absent.
+- Avoid unsupported absolutes. Preserve assumptions, uncertainty, negative findings, and limitations. Distinguish observed facts, mechanism explanations, hypotheses, and guarantees proved under stated assumptions.
+- Use bold primarily for headings and short paragraph labels, not routine model, method, variant, keyword, or acronym emphasis. Preserve meaningful table-ranking marks.
+- Cite every external method immediately after its name in prose, captions, and table descriptions. Verify bibliography entries and source support. Do not invent citation keys.
+- Use present tense for paper content and past tense for completed experiments.
+- Maintain one paper-level motivation. Each paragraph advances one local purpose with concrete actions, evidence, and a result or transition. Do not repeat Motivation headings. Use purpose-led openings without mechanically repeating a template.
+- Abstract: problem, existing-practice limitation, method, mechanism, verified evidence. Introduce the method name once, do not introduce mathematical symbols, and state measured comparisons.
+- Introduction: narrow to the research gap and mechanism. Keep the announced contribution count consistent and each contribution testable or explicitly theoretical.
+- Related Work: organize by technical question and compare assumptions and mechanisms. End with a precise distinction, without new method equations, results, or contribution claims.
+- Method: connect definitions, objectives, mechanisms, any controller, and the final training procedure. Experiments: state research questions and present claim, exact evidence, and applicable scope, including negative results.
+
+## Mathematics, results, and appendix
+
+- Prose is primary. Before key formulas, state objects, assumptions, and purpose. After them, explain meaning, conditions, and downstream use. Group intermediate algebra.
+- Distinguish exact identities, local approximations, and chosen surrogates. Define symbols before use and audit signs by differentiation when relevant.
+- Check support, stop-gradient boundaries, masks, normalizers, and coefficients across method, algorithm, captions, notation, and proofs. Do not confuse probability displacement, log-density contrast, and logit updates.
+- Recompute means and differences from authoritative results with explicit aggregation and rounding. Preserve missing values and update dependent prose in scope. Do not invent experimental settings or theory.
+- Correlations, signed means, or large weights do not establish causality, per-sample properties, or cross-seed stability. Verify compute scope and timing definitions without adding overlapping component times.
+- Keep core definitions, complete objectives, key intuition, and the end-to-end algorithm in the main text. Put full proofs, support details, settings, extra results, and limitations in a coherent appendix.
+- Preserve existing appendix letters. Maintain a linked appendix-only contents page listing every section and subsection with page numbers. State each section's purpose and main-text connection. Proofs restate assumptions and target claims, and experimental sections explain fixed settings.
+- Use stable semantic labels, continuous main equation numbers, and section-prefixed appendix equations where compatible. Number key definitions and conclusions rather than every algebra line. Explain what an appendix reference provides.
+
+## Figures and algorithms
+
+- Deliver scientific figures as PDF with vector plot elements and embedded fonts. Design for final insertion dimensions.
+- In the compiled paper PDF at 100% viewer zoom, all tick labels, legends, titles, annotations, and mathematical text must be readable without extra magnification. Inspect the embedded figure, not just the source export.
+- NewTX plotting baseline at original export size: panel titles 13 pt in small caps, axis labels 11.5 pt, ticks and legends 11 pt, default text and scientific-notation annotations 12 pt. Use NewTX Text and NewTX Math for matching manuscripts. These source sizes scale after insertion and do not replace the final-size check.
+- Do not shrink fonts to force a multi-panel figure to fit. Reorganize, shorten labels, enlarge, or split. Keep fonts and task or method colors consistent, with line styles or markers aiding distinction.
+- Main figures explain the mechanism or central evidence. Method diagrams expose data flow and frozen quantities. Do not reuse known-invalid assets.
+- Captions define comparison purpose, settings, variants, metrics, improvement direction, smoothing, missingness, and uncertainty where available. Tables use matched settings, units, arrows, and verified rankings, distinguishing best from final results.
+- Keep dense tables and complete curves in the appendix. Place algorithms near their discussion, declare inputs and outputs before steps, and use a Return when a value is returned. Match all steps to the prose and use LaTeX syntax, not Markdown fences inside algorithms.
+
+## Verification and delivery
+
+- Compile substantive LaTeX edits with `latexmk -pdf` into a temporary directory and resolve references. Check missing files, undefined citations and references, duplicate labels, overflow, stale symbols, duplicated proofs, and numbering.
+- Inspect affected pages, long formulas, tables, algorithms, prompt boxes, captions, floats, whitespace, and appendix links. Preserve `hidelinks` when requested without disabling hyperlinks.
+- For authorized arXiv packaging, include only necessary dependencies and licensed resources. Resolve same-basename TeX/PDF collisions by renaming wrappers and updating callers, not deleting required images. Check case-insensitive basenames across directories.
+- Compile an extracted source package independently. Do not ship private data, credentials, backups, or unrelated files.
+- Report modified files, checks actually performed, unverified facts, and remaining warnings. Never call a paper, plot, or package verified on the basis of an unrun check.

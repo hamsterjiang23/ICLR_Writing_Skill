@@ -1,0 +1,55 @@
+# ICLR Writing Skill
+
+面向英文 ICLR 风格论文的通用写作技能，覆盖语言、叙事、数学、实验、科研图和 LaTeX 投稿检查。它不是单独的绘图技能，也不是 ICLR 官方规范。
+
+项目提炼了论文协作中的通用要求，不包含原论文、实验数据、私人路径、作者联系方式或项目专属技术结论。语言风格是本技能采用的约定，具体任务要求和目标会议模板优先。
+
+## 核心约定
+
+- 正文不用分号、括号插话和破折号。保留数学、引用、LaTeX、代码和原始 prompt 的必要语法。
+- 避免 `is is`、模糊限定词和无依据的绝对结论。不以删掉条件的方式让结论更强。
+- 外部方法名称后立即跟对应引用，正文、图注和表格说明一致执行。
+- 一篇论文只有一个核心动机。段落交代局部目的、具体动作及结果。
+- 文字是主体，公式是支撑。关键公式前后说明假设、含义和用途。
+- 重新核算均值与差值，保留缺失结果。区分观察、机制解释和因果证据。
+- 科研图交付 PDF。按最终插入尺寸设计，在编译后的论文 PDF 以 **100% 缩放**查看时，图中文字应清晰可读。
+- NewTX 原尺寸基准为标题 13 pt，轴标签 11.5 pt，刻度和图例 11 pt，默认文字与科学计数法 12 pt。标题使用 small caps，插图缩放后仍需检查可读性。
+- 保护既有模板、匿名设置、标签及附录结构。编译和目视检查未做，不能声称通过。
+
+## 使用
+
+将仓库中的 `skills/iclr-paper-writing` 文件夹复制到你的 Codex 技能目录，通常为 `~/.codex/skills/`。只需安装该文件夹，技能的四份参考文档都包含在内，不依赖本仓库外的私人文件或其他技能。
+
+调用示例：
+
+```text
+使用 $iclr-paper-writing 润色当前 Method，保留公式与标签。
+使用 $iclr-paper-writing 检查 Results 的数值、引用位置和结论边界。
+使用 $iclr-paper-writing 检查最终 PDF 图的字体及 arXiv 源码包。
+```
+
+技能不会自行授权上传、推送、提交论文或改动实验。只审核时不直接改稿，只有用户要求修改才实施。缺少来源或验证环境时，应报告缺口。
+
+## 文件导航
+
+| 文件 | 用途 |
+| --- | --- |
+| [SKILL.md](skills/iclr-paper-writing/SKILL.md) | 英文入口及按需阅读路由 |
+| [语言与叙事](skills/iclr-paper-writing/references/language-and-narrative.md) | 语言风格与各章节职责 |
+| [数学与实验](skills/iclr-paper-writing/references/mathematics-and-experiments.md) | 推导、符号、证据和复现 |
+| [图表规范](skills/iclr-paper-writing/references/figures-and-tables.md) | PDF、100% 可读性、图注和算法 |
+| [LaTeX 与投稿](skills/iclr-paper-writing/references/latex-and-submission.md) | 编译、排版、目录与源码包 |
+| [通用 AGENTS 片段](templates/AGENTS.paper-writing.md) | 可按项目调整后合并，不要覆盖既有 AGENTS.md |
+| [逐条规则映射](docs/rule-mapping.md) | 原规则的通用落点和未移植范围 |
+| [测试场景](tests/scenarios.md) | 合成输入及人工验收标准 |
+| [验证记录](docs/validation.md) | 实际检查结果与未检查事项 |
+
+## 验证与限制
+
+风格检查必须区分自然语言与受保护语法，不能用全局替换删除括号和分号。词法搜索只能找候选问题，不能证明论断成立、引用正确或字体可读。100% 可读性必须在最终论文页面确认，独立图在 200% 缩放下清晰不构成验收。
+
+本仓库的合成测试不等于任何论文已通过编译、审稿或投稿检查。规则的覆盖情况见映射表，已执行的测试见验证记录。
+
+## 许可
+
+本仓库原创文档使用 [MIT License](LICENSE)。不分发会议模板、第三方论文、字体或插图。引用和使用其他资源时，仍需遵守它们各自的许可。
