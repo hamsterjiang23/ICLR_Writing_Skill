@@ -1,6 +1,6 @@
 ---
 name: iclr-paper-writing
-description: Use when drafting, revising, or auditing an English ICLR-style research paper, its mathematical or experimental appendix, publication figures, or LaTeX submission package.
+description: Use when drafting, revising, or auditing an English ICLR-style research paper, its mathematical or experimental appendix, publication figures, or LaTeX submission package. Also use for widow words, inline equation compression, itemize or title-to-Abstract spacing, subplot readability, and consistent metric names.
 ---
 
 # ICLR Paper Writing
@@ -21,6 +21,18 @@ Read the manuscript entry point, target section, adjacent sections, and included
 | Method, equations, proofs, results, numerical claims, appendices | [Mathematics and experiments](references/mathematics-and-experiments.md), plus language for prose |
 | Figures, captions, tables, algorithms | [Figures and tables](references/figures-and-tables.md), plus language for prose and mathematics for claims |
 | LaTeX changes, numbering, layout, compilation, submission packaging | [LaTeX and submission](references/latex-and-submission.md) |
+
+## Reusable layout priorities
+
+- Avoid very short final lines, including two words or a short phrase with math.
+- Use inline formulas for compact definitions when appropriate, and update callers when numbering changes.
+- Adjust list indentation, paragraph-label gaps, and title-to-Abstract whitespace locally.
+- Spend recovered space on necessary explanation, not filler.
+- Inspect figure text and subplot spacing at the final insertion size.
+- Unify metric notation across prose, tables, appendices, and embedded plot text.
+
+Read T6–T7 for layout, M7–M8 for formulas and metrics, and F6 for subplot details.
+Compile and inspect actual pages before claiming these checks passed.
 
 ## Working contract
 

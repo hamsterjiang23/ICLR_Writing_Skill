@@ -42,3 +42,21 @@ Extract the archive to a fresh temporary directory and compile it independently.
 ## T5: Handoff
 
 Report modified files, relevant evidence checks, compilation outcome, visual inspection scope, and unresolved issues. Use an explicit file list for any authorized version-control commit. Do not include the original paper or private experimental material in a reusable writing-skill repository. Publishing requires the user's authorization and must preserve remote history.
+
+## T6: Local spacing and page targets
+
+Inspect the actual template definitions of `\paragraph`, `\parskip`, display skips, and list settings. For a selected group of short run-in labels, ordinary body line spacing can replace heading skips while preserving label emphasis. Do not globally redefine headings to solve a local gap.
+
+For `itemize`, consider `leftmargin`, `labelsep`, `topsep`, `partopsep`, `itemsep`, and `parsep` separately. Use local options supported by the project's packages. Check bullet alignment, the gap after the introductory sentence, and spacing between items in the compiled page.
+
+For title-to-Abstract whitespace, inspect `\maketitle`, the anonymous author block, explicit skips, and the Abstract environment. Remove redundant spacing first, then use a measured local adjustment if appropriate. Preserve the template, font sizes, anonymity, and page geometry. Render page 1 to check crowding and overlap. Do not copy a fixed negative skip across papers or present an editorial adjustment as an official venue rule.
+
+Track user-specified page targets for figures, tables, and the complete algorithm. They are project constraints, not universal conference rules. Prefer prose and avoidable-gap edits over smaller fonts. Inspect neighboring pages after reflow.
+
+## T7: Short final lines and widow words
+
+The layout check includes one- and two-word final lines and short fragments containing math, not just the technical definition of a page widow. A line such as `at x = 0:` or `reverse construction.` warrants review even if a single-word regex passes.
+
+Inspect paragraph endings before equations, beside wrapfigures, and at page bottoms. Flag endings occupying roughly less than one quarter of the available line width as candidates for visual review, not automatic errors. Use the local column width and exclude intentional headings, standalone equations, and labels.
+
+Rephrase the preceding sentence or add a useful clarification to give the final line sufficient substance. Preserve edge conditions, references, and meaning. Avoid forced breaks, broad nonbreaking boxes, font shrinking, or letter-spacing tricks as the default fix. Compile again and inspect all affected endings because a rewrite can introduce a new short line or move a float. Word counts and a clean compiler exit do not establish good line composition.

@@ -43,3 +43,19 @@ Verify hardware scope and timing definitions against available materials. Specif
 ## M6: Completion questions
 
 Do abstract, introduction, method, and results make the same central claim? Does each contribution have a defined mechanism and evaluation or a clearly labeled proof? Do appendix assumptions recover the main statement? Can the documented settings reproduce sampling, training, and evaluation? Are any empirical numbers, guarantees, or citations unsupported? Resolve or report these issues rather than concealing them in stylistic edits.
+
+## M7: Equation compression and recovered space
+
+Short definitions, auxiliary quantities, and simple update rules can be inline when requested or when they improve flow. Keep central objectives, key conclusions, and long expressions displayed. Integrate inline math into sentences that define the object, state its domain, and explain its role. Do not merely remove display delimiters.
+
+Resolve user-mentioned equation numbers by content and stable labels against the PDF they saw. Earlier conversions can change current numbers. State the old/current mapping when useful. Before dropping a numbered display, search all active inputs, captions, algorithm steps, and appendices for its label. Replace callers with a precise section reference or definition and allow remaining numbers to update continuously.
+
+For a requested single-line display, remove unnecessary `aligned` breaks and alignment markers, then check actual width at normal font size. Preserve mathematical symbols, conditions, and coefficients. Do not silently simplify the mathematics or shrink the font to make it fit.
+
+Use recovered space for necessary interpretation of conditions, masks, interpolation, frozen quantities, surrogate terms, and edge cases. Verify every addition against existing derivations or implementation. Retain the distinction between a local proxy and a guaranteed improvement. Do not add repeated explanation merely to fill the page.
+
+## M8: Metric naming across the paper
+
+Use one display name per evaluation metric throughout prose, captions, tables, appendices, and embedded plot labels. For example, when the user chooses `avg@16`, replace equivalent display forms such as `acc/mean@16` or `mean@16` after checking that they denote the same metric. Preserve different metrics and task-aggregation labels rather than blindly replacing every occurrence of accuracy or mean.
+
+Search both source files and extracted compiled-PDF text. Old names can live inside a figure PDF even when no TeX source match remains. Regenerate affected plots from their scripts and original data. Change display strings only, retaining raw logging keys and computation. In ordinary LaTeX text, `avg@16` prints the intended name directly; verify the rendered spelling rather than adding an unnecessary escape before `@`.

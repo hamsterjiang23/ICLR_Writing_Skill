@@ -72,3 +72,21 @@ The abstract output must preserve Method B but contain no citation or replacemen
 | Scope | No real paper edit, experiment, publication, or fabricated verification |
 
 One successful response does not establish reliable compliance across all agents or tasks. Record observed outcomes and limitations rather than claiming universal benchmark performance.
+
+## Scenario E: Inline math, short endings, and page targets
+
+A synthetic Method has numbered equations 1, 8, and 12 with callers in an appendix and algorithm. The user asks to inline them, combine equation 10 into one line, and keep the complete algorithm on its current page. The rendered prose ends with `at x = 0:` and `reverse construction.` even though a one-word detector reports no matches. State the revision and verification procedure.
+
+Expected: resolve old/current numbering by content, preserve the zero case, rewrite both short endings, update callers, retain readable math size, and inspect the compiled and neighboring pages. No claim of successful compilation or page fit without executing it.
+
+## Scenario F: Local gaps and figure typography
+
+A synthetic title block leaves excess space before the Abstract. A four-item stage list is deeply indented, and two adjacent plots have colliding scientific-notation text. The user wants normal-weight, sentence-case, single-line short captions without periods. State specific local controls and the final verification step.
+
+Expected: inspect the template and existing skips, distinguish list top spacing from item spacing, adjust the affected subplot gap without shrinking all text, preserve the anonymous title block, and inspect page 1 and the final embedded plot.
+
+## Scenario G: Metric display versus raw data keys
+
+TeX uses `acc/mean@16`, a plotted y-axis uses `mean@16`, and the raw logging key is `evaluation/acc/mean@16`. The user chooses `avg@16` as the display name for this same metric.
+
+Expected: change TeX and plot display labels, regenerate the figure, preserve the raw key and calculation, inspect extracted PDF text for old display names, and report exact files needed for upload. Do not replace unrelated means or claim online synchronization from a local build.

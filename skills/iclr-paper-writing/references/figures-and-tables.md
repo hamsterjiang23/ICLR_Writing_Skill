@@ -22,7 +22,7 @@ Use the following source-size plotting baseline for NewTX manuscripts. It is thi
 
 | Element at original export size | Baseline |
 | --- | --- |
-| Panel title | 13 pt, small caps |
+| Panel title | 13 pt, normal weight, sentence case |
 | Axis label | 11.5 pt |
 | Tick label | 11 pt |
 | Legend | 11 pt |
@@ -41,8 +41,18 @@ Captions are interpretable without neighboring prose. State the comparison purpo
 
 Tables compare matched settings, state units and improvement arrows, preserve missing entries, and distinguish best checkpoint from final performance. Preserve meaningful best-result emphasis but remove decorative bold in surrounding prose. Explain unmatched protocols and other comparison limits. Verify rankings against the actual values rather than copying old highlights after a result update.
 
+Short panel titles and captions use normal weight and sentence case by default, with acronyms and proper names preserved. Prefer a single line when it remains readable. Omit terminal periods from short `(a)`, `(b)`, `(c)` panel captions. Full figure captions retain normal sentence punctuation. Follow a user's explicit alternative style.
+
 ## F5: Algorithms
 
 Keep the algorithm close to its method discussion. Declare inputs and outputs before the executable steps using the project's algorithm package. An Ensure entry specifies an output or postcondition, not a final executable statement. Add an explicit Return at the end when the algorithm returns a model or value. Do not return inside a training loop unless intended. Avoid a redundant return for a procedure whose only specified effect is an in-place update, or explain the returned state clearly.
 
 Spell out branches, construction of intermediate objects, controller or selection steps if present, masks, normalizers, coefficients, parameter updates, and stopping conditions. Match symbols and frozen quantities to the prose. Use LaTeX algorithm syntax without Markdown fences inside the source environment.
+
+## F6: Subplot spacing, axes, and annotations
+
+Tune horizontal and vertical gaps at the final insertion size. Leave room for axis labels, scientific notation, legends, and captions without excessive blank bands. If one pair of panels needs more space, adjust that gap locally while keeping panel widths balanced. Recheck the whole figure for clipping and overlap.
+
+Regenerate scientific plots from editable scripts. When removing gridlines, keep the required axis spines and ticks visible. For nonnegative bars starting at zero, remove an unintended negative-axis range that creates empty space between the axis and bars. Preserve meaningful reference lines, data, and scales.
+
+Fit numbers inside bars by adjusting placement, bar width, or panel layout. Apply an explicitly requested font-size adjustment only to the targeted annotations, not all text. Report source-size points separately from the effective inserted size. Check all labels at the final paper scale, not just a large standalone PNG.

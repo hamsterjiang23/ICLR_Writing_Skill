@@ -40,7 +40,7 @@ Adapt this fragment to the active project and merge it into existing instruction
 
 - Deliver scientific figures as PDF with vector plot elements and embedded fonts. Design for final insertion dimensions.
 - In the compiled paper PDF at 100% viewer zoom, all tick labels, legends, titles, annotations, and mathematical text must be readable without extra magnification. Inspect the embedded figure, not just the source export.
-- NewTX plotting baseline at original export size: panel titles 13 pt in small caps, axis labels 11.5 pt, ticks and legends 11 pt, default text and scientific-notation annotations 12 pt. Use NewTX Text and NewTX Math for matching manuscripts. These source sizes scale after insertion and do not replace the final-size check.
+- NewTX plotting baseline at original export size: panel titles 13 pt in normal weight and sentence case, axis labels 11.5 pt, ticks and legends 11 pt, default text and scientific-notation annotations 12 pt. Use NewTX Text and NewTX Math for matching manuscripts. These source sizes scale after insertion and do not replace the final-size check.
 - Do not shrink fonts to force a multi-panel figure to fit. Reorganize, shorten labels, enlarge, or split. Keep fonts and task or method colors consistent, with line styles or markers aiding distinction.
 - Main figures explain the mechanism or central evidence. Method diagrams expose data flow and frozen quantities. Do not reuse known-invalid assets.
 - Captions define comparison purpose, settings, variants, metrics, improvement direction, smoothing, missingness, and uncertainty where available. Tables use matched settings, units, arrows, and verified rankings, distinguishing best from final results.
@@ -53,3 +53,12 @@ Adapt this fragment to the active project and merge it into existing instruction
 - For authorized arXiv packaging, include only necessary dependencies and licensed resources. Resolve same-basename TeX/PDF collisions by renaming wrappers and updating callers, not deleting required images. Check case-insensitive basenames across directories.
 - Compile an extracted source package independently. Do not ship private data, credentials, backups, or unrelated files.
 - Report modified files, checks actually performed, unverified facts, and remaining warnings. Never call a paper, plot, or package verified on the basis of an unrun check.
+
+## Layout refinement
+
+- Treat one-word, two-word, and short math-containing paragraph endings as visual review candidates. Rewrite locally without losing conditions, then compile and inspect again.
+- Consider inline math for short definitions and auxiliary rules. Keep key displays readable and update all references when removing equation numbers.
+- Tune `itemize` indentation and vertical spacing locally. Inspect title-to-Abstract and run-in heading gaps without globally modifying the template or shrinking fonts.
+- Use recovered space for necessary explanation rather than padding. Track explicit page targets for figures and the complete algorithm.
+- Use readable serif figure text, normal-weight sentence-case short panel captions, and balanced subplot gaps. Keep axes visible when removing grids and check numeric annotations for clipping.
+- Unify metric display names across prose, tables, appendices, and embedded graphics, preserving raw logging keys and data. Compilation alone does not verify final-page layout.
