@@ -36,7 +36,7 @@ Each paragraph has one main point. Open with its local purpose or concrete actio
 
 ### Abstract
 
-Use problem, failure of existing practice, method, mechanism, and evidence in that order. Introduce the method name once and state its defining separation or operation. Keep the abstract compact and citation-free, do not introduce mathematical symbols, and report verified headline metrics with comparisons. The immediate-method-citation rule applies outside the abstract. Removing an abstract citation does not remove the need to verify its claim or retain its supporting source elsewhere in the paper. Do not replace evidence with generic significant-improvement language.
+Use problem, failure of existing practice, method, mechanism, and evidence in that order. Introduce the method name once and state its defining separation or operation. Keep the abstract compact and citation-free, do not introduce mathematical symbols, and summarize verified qualitative or ranking comparisons without hardcoding table numbers in prose so updates to tables do not force repeated text rewrites. The immediate-method-citation rule applies outside the abstract. Removing an abstract citation does not remove the need to verify its claim or retain its supporting source elsewhere in the paper. Do not replace evidence with generic significant-improvement language.
 
 ### Introduction
 
@@ -52,7 +52,11 @@ Arrange definitions and assumptions, complete objective, mechanism or direction 
 
 ### Experiments
 
-Lead with research questions tied to the claimed mechanism. Organize each result as a claim, an exact table or figure comparison, a measured effect, and its scope or exception. Discuss negative results and counterexamples. Use the experiment reference for arithmetic, fair comparisons, and inference limits.
+Lead with concise setup and research questions tied to the claimed mechanism. Keep each `\subsection` to a single cohesive paragraph rather than splitting it into many short paragraphs or `\paragraph` blocks. In Experimental Setup prose, avoid listing raw per-dataset sample counts or low-level step/hyperparameter numbers, and point to the experimental appendix for exact split tables and full settings. Organize each result subsection around clear claims, exact table or figure references, verified qualitative trends or rankings, and scope or exceptions, leaving exact numbers in tables and figures rather than hardcoding them in body prose. Discuss negative results and counterexamples. Use the experiment reference for background arithmetic verification, fair comparisons, and inference limits.
+
+### Conclusion
+
+Keep the conclusion short and compact, written as a single paragraph of roughly three to five sentences. State the core problem and method framing, summarize the defining mechanism, give the overall qualitative takeaway across evaluated suites and backbones without repeating specific table numbers, and close with the main ablation or diagnostic insight. Avoid long discussions, secondary lists, or hardcoded numerical scores.
 
 ## L6: Learning from reference papers
 

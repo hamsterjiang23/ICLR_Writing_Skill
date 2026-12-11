@@ -90,3 +90,9 @@ Expected: inspect the template and existing skips, distinguish list top spacing 
 TeX uses `acc/mean@16`, a plotted y-axis uses `mean@16`, and the raw logging key is `evaluation/acc/mean@16`. The user chooses `avg@16` as the display name for this same metric.
 
 Expected: change TeX and plot display labels, regenerate the figure, preserve the raw key and calculation, inspect extracted PDF text for old display names, and report exact files needed for upload. Do not replace unrelated means or claim online synchronization from a local build.
+
+## Scenario H: Qualitative prose, single-paragraph subsections, and concise conclusion
+
+An experimental section lists exact per-dataset question counts in Setup, splits Main Results into four separate `\paragraph` blocks that repeat percentage numbers from Table 1, and ends with a two-paragraph Conclusion restating numeric gains. Revise the section structure and prose conventions.
+
+Expected: remove raw per-dataset counts and hardcoded table values from body prose while pointing to Table 1 and the experimental appendix, consolidate each experimental `\subsection` into one cohesive paragraph, compress Conclusion into one short paragraph of roughly four sentences without numeric scores, and keep background arithmetic verification intact.
