@@ -93,6 +93,6 @@ Expected: change TeX and plot display labels, regenerate the figure, preserve th
 
 ## Scenario H: Qualitative prose, cohesive paragraph units, and concise conclusion
 
-An experimental section lists exact per-dataset question counts in Setup, splits a single-topic result discussion into three short disconnected paragraphs that repeat percentage numbers from Table 1, and ends with a two-paragraph Conclusion restating numeric gains. Revise the section structure and prose conventions.
+An experimental or appendix section lists exact per-dataset question counts in Setup prose, splits a single-topic `\paragraph` discussion into three short disconnected paragraphs that repeat percentage numbers from Table 1, and ends with a two-paragraph Conclusion restating numeric gains. Revise the section structure and prose conventions.
 
-Expected: remove raw per-dataset counts and hardcoded table values from body prose while pointing to Table 1 and the experimental appendix, keep each single-topic subsection or distinct `\paragraph` block to one cohesive paragraph (allowing separate `\paragraph` headings for distinct analysis dimensions), compress Conclusion into one short paragraph of roughly four sentences without numeric scores, and keep background arithmetic verification intact.
+Expected: remove raw per-dataset counts and hardcoded table values from prose while pointing to Table 1 and appendix tables, keep each single-topic subsection or distinct `\paragraph` block in both main text and appendices to strictly one cohesive paragraph (allowing separate `\paragraph` headings for distinct dimensions), compress Conclusion into one short paragraph of roughly four sentences without numeric scores, and keep background arithmetic verification intact.

@@ -30,14 +30,14 @@ Read the manuscript entry point, target section, adjacent sections, and included
 - Spend recovered space on necessary explanation, not filler.
 - Inspect figure text and subplot spacing at the final insertion size.
 - Unify metric notation across prose, tables, appendices, and embedded plot text.
-- Keep prose free of hardcoded table numbers and dataset sample counts, keep each experimental subsection or run-in `\paragraph` topic to one cohesive paragraph, and keep the conclusion short and single-paragraph.
+- Keep prose free of hardcoded table numbers and dataset sample counts, keep each experimental or appendix subsection (or each distinct `\paragraph` block) to one cohesive paragraph, and keep the conclusion short and single-paragraph.
 
 Read T6–T7 for layout, M7–M8 for formulas and metrics, and F6 for subplot details.
 Compile and inspect actual pages before claiming these checks passed.
 
 ## Working contract
 
-Separate editable prose from protected mathematical, citation, code, and verbatim-prompt syntax before applying style rules. In prose, remove semicolons, parenthetical asides, and em dashes. Replace vague qualifiers with supported scope, not stronger claims. Keep the abstract citation-free. In main text, appendix prose, captions, and table descriptions, place verified citations immediately after external method names. Keep emphasis restrained. Keep prose claims qualitative and trend-based rather than hardcoding table or figure numbers or per-dataset sample counts, keep each experimental subsection or distinct `\paragraph` topic to one cohesive paragraph, and keep the conclusion brief and single-paragraph.
+Separate editable prose from protected mathematical, citation, code, and verbatim-prompt syntax before applying style rules. In prose, remove semicolons, parenthetical asides, and em dashes. Replace vague qualifiers with supported scope, not stronger claims. Keep the abstract citation-free. In main text, appendix prose, captions, and table descriptions, place verified citations immediately after external method names. Keep emphasis restrained. Keep prose claims qualitative and trend-based rather than hardcoding table or figure numbers or per-dataset sample counts, keep each single-topic subsection or distinct `\paragraph` block in both main text and appendices to one cohesive paragraph, and keep the conclusion brief and single-paragraph.
 
 Connect each paragraph's purpose to the paper's single motivation. Explain objects and assumptions before key equations, then interpret the result and its next use. Distinguish identities, approximations, and chosen surrogates. Preserve uncertainty and missing results. Verify means, differences, and inference boundaries against supplied evidence.
 
