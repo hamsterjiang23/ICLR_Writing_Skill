@@ -28,7 +28,10 @@
 
 ## 使用
 
-将仓库中的 `skills/iclr-paper-writing` 文件夹复制到你的 Codex 技能目录，通常为 `~/.codex/skills/`。只需安装该文件夹，技能的四份参考文档都包含在内，不依赖本仓库外的私人文件或其他技能。
+将仓库中的 `skills/iclr-paper-writing` 和/或 `skills/bestpaper-writing` 文件夹复制到你的技能目录（如 `~/.agents/skills/` 或 `~/.codex/skills/`）。两个技能均自包含各自的参考文档与脚本，不依赖本仓库外的私人文件。
+
+- **`skills/iclr-paper-writing`**：面向英文 ICLR 风格论文的精修、推导核验、图表可读性与投稿检查。
+- **`skills/bestpaper-writing`**：基于 60 篇顶会获奖论文（CVPR/ICCV/NeurIPS）语料与信息分层/排版规范的完整写作与制图技能，含 `SKILL.md`、`references/`、`assets/figures/`、`evals/` 及 `scripts/check_draft.py`、`scripts/check_figures.py`、`scripts/find_exemplars.py` 等自动化检查脚本。
 
 调用示例：
 
@@ -36,6 +39,7 @@
 使用 $iclr-paper-writing 润色当前 Method，保留公式与标签。
 使用 $iclr-paper-writing 检查 Results 的数值、引用位置和结论边界。
 使用 $iclr-paper-writing 检查最终 PDF 图的字体及 arXiv 源码包。
+使用 $bestpaper-writing 起草或重构 Abstract、Introduction、Method、Experiments 与图表方案，并运行 check_draft.py / check_figures.py。
 ```
 
 技能不会自行授权上传、推送、提交论文或改动实验。只审核时不直接改稿，只有用户要求修改才实施。缺少来源或验证环境时，应报告缺口。
@@ -49,6 +53,8 @@
 | [数学与实验](skills/iclr-paper-writing/references/mathematics-and-experiments.md) | 推导、符号、证据和复现 |
 | [图表规范](skills/iclr-paper-writing/references/figures-and-tables.md) | PDF、100% 可读性、图注和算法 |
 | [LaTeX 与投稿](skills/iclr-paper-writing/references/latex-and-submission.md) | 编译、排版、目录与源码包 |
+| [Best-Paper Writing Skill](skills/bestpaper-writing/SKILL.md) | 顶会获奖论文风格写作、信息分层、图表与排版自动化检查技能 |
+| [Best-Paper 署名与许可说明](skills/bestpaper-writing/NOTICE.md) | `bestpaper-writing` 的上游归属与许可声明 |
 | [通用 AGENTS 片段](templates/AGENTS.paper-writing.md) | 可按项目调整后合并，不要覆盖既有 AGENTS.md |
 | [逐条规则映射](docs/rule-mapping.md) | 原规则的通用落点和未移植范围 |
 | [测试场景](tests/scenarios.md) | 合成输入及人工验收标准 |
@@ -62,4 +68,4 @@
 
 ## 许可
 
-本仓库原创文档使用 [MIT License](LICENSE)。不分发会议模板、第三方论文、字体或插图。引用和使用其他资源时，仍需遵守它们各自的许可。
+本仓库原创文档使用 [MIT License](LICENSE)。`skills/bestpaper-writing` 保留其上游署名与许可声明，详见 [NOTICE.md](skills/bestpaper-writing/NOTICE.md) 与 [LICENSE-base-skill](skills/bestpaper-writing/LICENSE-base-skill)。不分发会议模板、第三方论文、字体或插图。引用和使用其他资源时，仍需遵守它们各自的许可。
