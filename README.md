@@ -16,7 +16,7 @@
 - 科研图交付 PDF。按最终插入尺寸设计，在编译后的论文 PDF 以 **100% 缩放**查看时，图中文字应清晰可读。
 - NewTX 原尺寸基准为标题 13 pt，轴标签 11.5 pt，刻度和图例 11 pt，默认文字与科学计数法 12 pt。短子图标题与 caption 默认句首大写、普通字重，短 caption 末尾不加句号，插图缩放后仍需检查可读性。
 - 保护既有模板、匿名设置、标签及附录结构。编译和目视检查未做，不能声称通过。
-- 正文与附录禁止泄露内部阶段标签（如 `Stage 4`、`Phase 2`、`Exp 1`）与主文底层精度/硬件细节；执行信息分层（1–2 个北极星指标、就地定义符号、独立稳健性段落、主表一格一数）；采用对称对齐的多子表、前导零统一、单行附录文献/符号表、2–3 行饱满矩形 caption、全宽无网格顶部对齐图例及图文混排的均衡页级浮动体节奏。
+- 正文与附录禁止泄露内部阶段标签（如 `Stage 4`、`Phase 2`、`Exp 1`）与主文底层精度/硬件细节；执行信息分层（1–2 个北极星指标、就地定义符号、独立稳健性段落、主表一格一数）；采用对称对齐的多子表、前导零统一、单行附录文献/符号表、2–3 行饱满矩形 caption、全宽无网格顶部对齐图例（稀疏 `1×2` 柱图可升格为全宽 `1×3` 三联图）及图文混排的均衡页级浮动体节奏；ACL/ARR 双栏模板下采用单栏（`\columnwidth`）附录目录与 2–4 词 `RQ` 锚定单行附录小标题。
 - 投稿前执行公平性与透明性核验：外部大教师/特权资源基线匹配、同视图 `1→2→3` 缩放解耦算法与视图来源、OOD 零泄漏选步（同域选步或免选步 `Last`）、强基线次级指标一致标注、事后固定参数与难易域反例消融诚实披露并重算加粗、新增模型后同步附录配置表（宽映射移入表注保 `0pt` 溢出）及行预算中性修订与跨页连锁复核。
 
 ## 可复用的排版精修要点
@@ -56,6 +56,7 @@
 | [图表规范](skills/iclr-paper-writing/references/figures-and-tables.md) | PDF、100% 可读性、图注和算法 |
 | [LaTeX 与投稿](skills/iclr-paper-writing/references/latex-and-submission.md) | 编译、排版、目录与源码包 |
 | [Best-Paper Writing Skill](skills/bestpaper-writing/SKILL.md) | 顶会获奖论文风格写作、信息分层、图表与排版自动化检查技能 |
+| [ACL/ARR 双栏排版约定](skills/bestpaper-writing/references/acl-conventions.md) | 8 页正文 + 第 9 页 Limitations、单栏 `\columnwidth` 附录目录、2–4 词 `RQ` 锚定小标题与全宽多面板图规范 |
 | [Best-Paper 署名与许可说明](skills/bestpaper-writing/NOTICE.md) | `bestpaper-writing` 的上游归属与许可声明 |
 | [通用 AGENTS 片段](templates/AGENTS.paper-writing.md) | 可按项目调整后合并，不要覆盖既有 AGENTS.md |
 | [逐条规则映射](docs/rule-mapping.md) | 原规则的通用落点和未移植范围 |
